@@ -1,0 +1,122 @@
+import { Route, Routes } from 'react-router';
+
+import Home from '../pages/Home';
+import NotFound from '../pages/NotFound';
+import '../pages/Lesson.css';
+
+import Employee from '../lessions/01-basic-props/components/Employee';
+import Product from '../lessions/01-basic-props/components/Product';
+import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
+
+export default function AppRoutes() {
+  return (
+    <Routes>
+      <Route path='/' element={<Home />} />
+
+      <Route
+        path='/props/basic-props'
+        element={
+          <section className='lesson-page'>
+            <header className='lesson-header'>
+              <p className='eyebrow'>Lesson 01</p>
+              <h1>Basic Props</h1>
+              <p className='lesson-lead'>
+                Props let you pass data from a parent component into a child component. Try
+                changing a value below and watch the same component render different content.
+              </p>
+            </header>
+
+            <div className='demo-grid'>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Product</span>
+                <Product
+                  name='Laptop'
+                  price={50000}
+                  category='Electronics'
+                  availability='Available'
+                />
+              </article>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Product</span>
+                <Product
+                  name='Mobile'
+                  price={20000}
+                  category='Electronics'
+                  availability='Not Available'
+                />
+              </article>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Product</span>
+                <Product
+                  name='Chair'
+                  price={2000}
+                  category='Furniture'
+                  availability='Available'
+                />
+              </article>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Employee</span>
+                <Employee
+                  name='Piyush'
+                  age={30}
+                  position='Software Engineer'
+                  department='IT'
+                  salary={75000}
+                />
+              </article>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Employee</span>
+                <Employee
+                  name='Salman Khan'
+                  age={55}
+                  position='Actor'
+                  department='Entertainment'
+                  salary={100000}
+                />
+              </article>
+            </div>
+          </section>
+        }
+      />
+
+      <Route
+        path='/props/typescript-props'
+        element={
+          <section className='lesson-page'>
+            <header className='lesson-header'>
+              <p className='eyebrow'>Lesson 02</p>
+              <h1>TypeScript Props</h1>
+              <p className='lesson-lead'>
+                Describe the shape of your props with a TypeScript interface. Optional fields,
+                such as availability, are marked with a question mark.
+              </p>
+            </header>
+
+            <div className='demo-grid'>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Product</span>
+                <TypeScriptPropsProduct
+                  name='Laptop'
+                  price={50000}
+                  category='Electronics'
+                  availability={true}
+                />
+              </article>
+              <article className='demo-card'>
+                <span className='demo-card-label'>Product</span>
+                <TypeScriptPropsProduct
+                  name='Mobile'
+                  price={20000}
+                  category='Electronics'
+                  availability={false}
+                />
+              </article>
+            </div>
+          </section>
+        }
+      />
+
+      <Route path='*' element={<NotFound />} />
+    </Routes>
+  );
+}
