@@ -2,7 +2,7 @@ export type Lesson = {
   to: string;
   number: string;
   title: string;
-  description: string;
+  description?: string;
 };
 
 export type LessonCategory = {
@@ -27,6 +27,17 @@ export const lessonCategories: LessonCategory[] = [
         number: '02',
         title: 'TypeScript Props',
         description: 'Type your props with interfaces and optional fields.',
+      },
+    ],
+  },
+  {
+    id: 'state',
+    label: 'State & Hooks',
+    lessons: [
+      {
+        to: '/state/useState/counter',
+        number: '03',
+        title: 'useState Counter',
       },
     ],
   },

@@ -1,13 +1,13 @@
 import { Route, Routes } from 'react-router';
 
 import Home from '../pages/Home';
-import NotFound from '../pages/NotFound';
 import '../pages/Lesson.css';
+import NotFound from '../pages/NotFound';
 
 import Employee from '../lessions/01-basic-props/components/Employee';
 import Product from '../lessions/01-basic-props/components/Product';
 import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
-
+import Counter from '../lessions/03-use-state/examples/Counter';
 export default function AppRoutes() {
   return (
     <Routes>
@@ -21,8 +21,9 @@ export default function AppRoutes() {
               <p className='eyebrow'>Lesson 01</p>
               <h1>Basic Props</h1>
               <p className='lesson-lead'>
-                Props let you pass data from a parent component into a child component. Try
-                changing a value below and watch the same component render different content.
+                Props let you pass data from a parent component into a child
+                component. Try changing a value below and watch the same
+                component render different content.
               </p>
             </header>
 
@@ -87,8 +88,9 @@ export default function AppRoutes() {
               <p className='eyebrow'>Lesson 02</p>
               <h1>TypeScript Props</h1>
               <p className='lesson-lead'>
-                Describe the shape of your props with a TypeScript interface. Optional fields,
-                such as availability, are marked with a question mark.
+                Describe the shape of your props with a TypeScript interface.
+                Optional fields, such as availability, are marked with a
+                question mark.
               </p>
             </header>
 
@@ -116,6 +118,7 @@ export default function AppRoutes() {
         }
       />
 
+      <Route path='/state/useState/counter' element={<Counter />} />
       <Route path='*' element={<NotFound />} />
     </Routes>
   );
