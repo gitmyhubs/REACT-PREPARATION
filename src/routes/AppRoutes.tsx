@@ -8,6 +8,7 @@ import Employee from '../lessions/01-basic-props/components/Employee';
 import Product from '../lessions/01-basic-props/components/Product';
 import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
 import Counter from '../lessions/03-use-state/examples/Counter';
+import SkillsUseState from '../lessions/03-use-state/examples/SkillsUseState';
 import UseStateChangeName from '../lessions/03-use-state/examples/UseStateChangeName';
 export default function AppRoutes() {
   return (
@@ -124,6 +125,7 @@ export default function AppRoutes() {
         path='/state/useState/change-name'
         element={<UseStateChangeName />}
       />
+      <Route path='/state/useState/skills' element={<SkillsUseState />} />
       <Route path='*' element={<NotFound />} />
     </Routes>
   );
