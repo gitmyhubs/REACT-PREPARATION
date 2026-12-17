@@ -36,13 +36,18 @@ export const lessonCategories: LessonCategory[] = [
     lessons: [
       {
         to: '/state/useState/counter',
-        number: '03',
+        number: '01',
         title: 'useState Counter',
       },
       {
         to: '/state/useState/change-name',
-        number: '04',
+        number: '02',
         title: 'useState Change Name',
+      },
+      {
+        to: '/state/useState/skills',
+        number: '03',
+        title: 'Displaying Skills by using useState',
       },
     ],
   },
