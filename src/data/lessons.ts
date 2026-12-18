@@ -49,6 +49,11 @@ export const lessonCategories: LessonCategory[] = [
         number: '03',
         title: 'Displaying Skills by using useState',
       },
+      {
+        to: '/state/useState/login',
+        number: '04',
+        title: 'Login/Logout functionality',
+      },
     ],
   },
 ];
