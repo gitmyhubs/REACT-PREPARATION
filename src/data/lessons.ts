@@ -54,6 +54,11 @@ export const lessonCategories: LessonCategory[] = [
         number: '04',
         title: 'Login/Logout functionality',
       },
+      {
+        to: '/state/useState/ShowHidePassword',
+        number: '05',
+        title: 'Show/Hide password',
+      },
     ],
   },
 ];
