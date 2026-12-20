@@ -40,8 +40,13 @@ export const lessonCategories: LessonCategory[] = [
         title: 'useState Counter',
       },
       {
-        to: '/state/useState/change-name',
+        to: '/state/useState/counter-app',
         number: '02',
+        title: 'useState Counter with MUI',
+      },
+      {
+        to: '/state/useState/change-name',
+        number: '03',
         title: 'useState Change Name',
       },
       {
