@@ -7,6 +7,7 @@ import NotFound from '../pages/NotFound';
 import Employee from '../lessions/01-basic-props/components/Employee';
 import Product from '../lessions/01-basic-props/components/Product';
 import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
+import CounterApp from '../lessions/03-use-state/examples/01-CounterApp/CounterApp';
 import LoginLogout from '../lessions/03-use-state/examples/04-LoginLogout/LoginLogout';
 import ShowHidePassword from '../lessions/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
 import Counter from '../lessions/03-use-state/examples/Counter';
@@ -123,6 +124,7 @@ export default function AppRoutes() {
       />
 
       <Route path='/state/useState/counter' element={<Counter />} />
+      <Route path='/state/useState/counter-app' element={<CounterApp />} />
       <Route
         path='/state/useState/change-name'
         element={<UseStateChangeName />}
