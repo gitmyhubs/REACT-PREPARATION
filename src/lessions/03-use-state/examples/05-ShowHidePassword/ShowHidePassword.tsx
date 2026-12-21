@@ -2,6 +2,7 @@ import { Visibility, VisibilityOff } from '@mui/icons-material';
 import { Button, IconButton, InputAdornment } from '@mui/material';
 import Box from '@mui/material/Box';
 import TextField from '@mui/material/TextField';
+import { Eye, EyeOff } from 'lucide-react';
 import { useState } from 'react';
 
 export default function ShowHidePassword() {
@@ -19,14 +20,39 @@ export default function ShowHidePassword() {
         }}
       >
         <h1>Implement Show/Hide Password with Basic</h1>
-        <input
-          type={showPassword ? 'text' : 'password'}
-          placeholder='Enter Password'
-          style={{ width: '500px', height: '30px' }}
-        />
-        <button onClick={() => setShowPassword(!showPassword)}>
-          {showPassword ? 'Hide' : 'Show'}
-        </button>
+        <div
+          style={{
+            position: 'relative',
+            width: '500px',
+          }}
+        >
+          <input
+            type={showPassword ? 'text' : 'password'}
+            placeholder='Enter Password'
+            style={{
+              width: '100%',
+              height: '40px',
+              padding: '0 40px 0 10px',
+              boxSizing: 'border-box',
+            }}
+          />
+          <button
+            onClick={() => setShowPassword(!showPassword)}
+            style={{
+              position: 'absolute',
+              right: '10px',
+              top: '50%',
+              transform: 'translateY(-50%)',
+              border: 'none',
+              background: 'transparent',
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+            }}
+          >
+            {showPassword ? <EyeOff /> : <Eye />}
+          </button>
+        </div>
       </div>
       <br />
       <Box
