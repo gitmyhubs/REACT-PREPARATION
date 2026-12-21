@@ -51,17 +51,17 @@ export const lessonCategories: LessonCategory[] = [
       },
       {
         to: '/state/useState/skills',
-        number: '03',
+        number: '04',
         title: 'Displaying Skills by using useState',
       },
       {
         to: '/state/useState/login',
-        number: '04',
+        number: '05',
         title: 'Login/Logout functionality',
       },
       {
         to: '/state/useState/ShowHidePassword',
-        number: '05',
+        number: '06',
         title: 'Show/Hide password',
       },
     ],
