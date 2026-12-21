@@ -9,10 +9,10 @@ import Product from '../lessions/01-basic-props/components/Product';
 import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
 import Counter from '../lessions/03-use-state/examples/01-CounterApp/Counter';
 import CounterApp from '../lessions/03-use-state/examples/01-CounterApp/CounterApp';
+import UseStateChangeName from '../lessions/03-use-state/examples/02-changeName/UseStateChangeName';
+import SkillsUseState from '../lessions/03-use-state/examples/03-addSkills/SkillsUseState';
 import LoginLogout from '../lessions/03-use-state/examples/04-LoginLogout/LoginLogout';
 import ShowHidePassword from '../lessions/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
-import SkillsUseState from '../lessions/03-use-state/examples/SkillsUseState';
-import UseStateChangeName from '../lessions/03-use-state/examples/UseStateChangeName';
 export default function AppRoutes() {
   return (
     <Routes>
