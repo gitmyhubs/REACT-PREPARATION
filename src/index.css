@@ -1,10 +1,10 @@
 :root {
   --font-sans:
-    'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
-    'Helvetica Neue', Arial, sans-serif;
+    'Inter', ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono:
-    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
-    monospace;
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono',
+    'Courier New', monospace;
 
   --color-bg: #f7f8fc;
   --color-surface: #ffffff;
@@ -19,9 +19,11 @@
 
   --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
   --shadow-md:
-    0 18px 36px -22px rgba(15, 23, 42, 0.22), 0 6px 14px -8px rgba(15, 23, 42, 0.08);
+    0 18px 36px -22px rgba(15, 23, 42, 0.22),
+    0 6px 14px -8px rgba(15, 23, 42, 0.08);
   --shadow-lg:
-    0 32px 60px -28px rgba(15, 23, 42, 0.25), 0 12px 24px -16px rgba(15, 23, 42, 0.1);
+    0 32px 60px -28px rgba(15, 23, 42, 0.25),
+    0 12px 24px -16px rgba(15, 23, 42, 0.1);
 
   --header-height: 72px;
 
@@ -52,8 +54,16 @@ body {
   min-height: 100vh;
   margin: 0;
   background:
-    radial-gradient(60rem 28rem at 8% -10%, rgba(99, 102, 241, 0.12), transparent 65%),
-    radial-gradient(52rem 26rem at 96% 0%, rgba(14, 165, 233, 0.09), transparent 65%),
+    radial-gradient(
+      60rem 28rem at 8% -10%,
+      rgba(99, 102, 241, 0.12),
+      transparent 65%
+    ),
+    radial-gradient(
+      52rem 26rem at 96% 0%,
+      rgba(14, 165, 233, 0.09),
+      transparent 65%
+    ),
     var(--color-bg);
   background-attachment: fixed;
 }
@@ -220,4 +230,37 @@ svg {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
+}
+
+/* Employee List */
+.employee-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Employee Card */
+.employee-card {
+  width: 250px;
+  padding: 20px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.employee-card h3 {
+  margin-bottom: 8px;
+}
+
+.employee-card p {
+  margin-bottom: 10px;
+  color: var(--color-text);
+}
+
+.employee-card hr {
+  margin: 14px 0;
+  border: 0;
+  border-top: 1px solid var(--color-border);
 }
