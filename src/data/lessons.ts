@@ -28,6 +28,12 @@ export const lessonCategories: LessonCategory[] = [
         title: 'TypeScript Props',
         description: 'Type your props with interfaces and optional fields.',
       },
+      {
+        to: '/props/props-with-destructuring',
+        number: '03',
+        title: 'Props with destructuring',
+        description: 'props, destructuring, default value',
+      },
     ],
   },
   {

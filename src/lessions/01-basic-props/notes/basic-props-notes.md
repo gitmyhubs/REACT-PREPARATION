@@ -91,43 +91,6 @@ export default function ChildComponent(props) {
 - Use quotes for string values.
 - Use curly braces `{}` for JavaScript values such as numbers and booleans.
 
-## 6. What I Practiced
-
-### Exercise 1: Employee Component
-
-I created an Employee component and passed these details from `App.tsx`:
-
-- Name
-- Age
-- Position
-- Department
-- Salary
-
-I reused the Employee component to display different employees.
-
-### Exercise 2: Product Component
-
-I created a Product component and passed these details from `App.tsx`:
-
-- Name
-- Price
-- Category
-- Availability
-
-I reused the Product component three times to display:
-
-1. Laptop
-2. Mobile
-3. Chair
-
-## 7. Common Mistakes
-
-1. Forgetting to pass a prop from the parent component.
-2. Using the wrong prop name in the child component.
-3. Forgetting to use `props.` when accessing a property.
-4. Trying to modify props directly inside the child component.
-5. Using curly braces incorrectly when passing values.
-
 ## 8. Interview Questions
 
 **Q1. What are Props in React?**
@@ -154,16 +117,6 @@ Answer: A parent component is a component that renders another component and can
 
 Answer: A child component is a component that receives props from its parent component.
 
-## 9. What I Understood
-
-Write these answers in your own words:
-
-1. What are Props?
-2. Why do we use Props?
-3. How does data travel from parent to child?
-4. Why are Props read-only?
-5. How did I use Props in my Employee and Product components?
-
 ## 10. Final Summary
 
 - Props means Properties.
@@ -172,3 +125,93 @@ Write these answers in your own words:
 - Props help display dynamic data.
 - Props are read-only.
 - We access props using `props.propertyName`.
+
+## Destructuring in React
+
+Destructuring is a JavaScript feature that allows us to extract values from an array or object and store them in seperate variables.
+
+Let's understand with a simple example.
+
+# Without destructuring:
+
+```tsx
+const user = {
+  name: 'Piyush',
+  age: 25,
+  role: 'Frontend Developer',
+};
+
+const name = user.name;
+const age = user.age;
+const role = user.role;
+
+console.log(name);
+console.log(age);
+console.log(role);
+```
+
+# With Destructuring
+
+```tsx
+const user = {
+  name: 'Piyush',
+  age: 25,
+  role: 'Frontend Developer',
+};
+
+const { name, age, role } = user;
+
+console.log(name);
+console.log(age);
+console.log(role);
+```
+
+**Notice this syntax:**
+const { name, age, role } = user;
+
+Here:
+
+- name extracts user.name.
+- age extracts user.age.
+- role extracts user.role.
+  Both approaches produce the same result.
+
+We directly extract the properties inside the function parameters.
+
+This is called Props Destructuring.
+
+## What are default values?
+
+Suppose you have a reusable Button component.
+
+Sometimes you want to pass a button label, but if the parent component doesn't provide one, you want to display a default label.
+
+You can achieve this using default values.
+
+Example:
+
+```tsx
+interface ButtonProps {
+  title?: string;
+}
+
+function CustomButton({ title = 'Click Me' }: ButtonProps) {
+  return <button>{title}</button>;
+}
+
+export default CustomButton;
+```
+
+Here:
+title = 'Click Me'
+
+Means if the parent doesn't provide title, React uses 'Click Me'.
+
+Let's see both situations.
+
+Parent component:
+<CustomButton title="Login" />
+
+<CustomButton />
+
+<CustomButton title="Register" />
