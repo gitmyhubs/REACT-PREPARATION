@@ -4,7 +4,7 @@ import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
 
-import DestructureEmployeeList from '../lessions/01-basic-props/components/DestructureEmployeeList';
+import DestructureEmployeeList from '../lessions/01-basic-props/components/destructuring/DestructureEmployeeList';
 import Employee from '../lessions/01-basic-props/components/Employee';
 import Product from '../lessions/01-basic-props/components/Product';
 import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
