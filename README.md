@@ -66,7 +66,7 @@ Open the local URL displayed in your terminal to view the project.
 ```text
 src/
 ├── components/
-├── lessions/
+├── lessons/
 ├── routes/
 ├── App.tsx
 └── main.tsx
