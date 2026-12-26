@@ -4,16 +4,16 @@ import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
 
-import DestructureEmployeeList from '../lessions/01-basic-props/components/destructuring/DestructureEmployeeList';
-import Employee from '../lessions/01-basic-props/components/Employee';
-import Product from '../lessions/01-basic-props/components/Product';
-import TypeScriptPropsProduct from '../lessions/02-typescript-props/components/TypeScriptPropsProduct';
-import Counter from '../lessions/03-use-state/examples/01-CounterApp/Counter';
-import CounterApp from '../lessions/03-use-state/examples/01-CounterApp/CounterApp';
-import UseStateChangeName from '../lessions/03-use-state/examples/02-changeName/UseStateChangeName';
-import SkillsUseState from '../lessions/03-use-state/examples/03-addSkills/SkillsUseState';
-import LoginLogout from '../lessions/03-use-state/examples/04-LoginLogout/LoginLogout';
-import ShowHidePassword from '../lessions/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
+import DestructureEmployeeList from '../lessons/01-basic-props/components/destructuring/DestructureEmployeeList';
+import Employee from '../lessons/01-basic-props/components/Employee';
+import Product from '../lessons/01-basic-props/components/Product';
+import TypeScriptPropsProduct from '../lessons/02-typescript-props/components/TypeScriptPropsProduct';
+import Counter from '../lessons/03-use-state/examples/01-CounterApp/Counter';
+import CounterApp from '../lessons/03-use-state/examples/01-CounterApp/CounterApp';
+import UseStateChangeName from '../lessons/03-use-state/examples/02-changeName/UseStateChangeName';
+import SkillsUseState from '../lessons/03-use-state/examples/03-addSkills/SkillsUseState';
+import LoginLogout from '../lessons/03-use-state/examples/04-LoginLogout/LoginLogout';
+import ShowHidePassword from '../lessons/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
 export default function AppRoutes() {
   return (
     <Routes>
