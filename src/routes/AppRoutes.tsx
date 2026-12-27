@@ -1,9 +1,5 @@
 import { Route, Routes } from 'react-router';
 
-import Home from '../pages/Home';
-import '../pages/Lesson.css';
-import NotFound from '../pages/NotFound';
-
 import DestructureEmployeeList from '../lessons/01-basic-props/components/destructuring/DestructureEmployeeList';
 import Employee from '../lessons/01-basic-props/components/Employee';
 import Product from '../lessons/01-basic-props/components/Product';
@@ -14,6 +10,10 @@ import UseStateChangeName from '../lessons/03-use-state/examples/02-changeName/U
 import SkillsUseState from '../lessons/03-use-state/examples/03-addSkills/SkillsUseState';
 import LoginLogout from '../lessons/03-use-state/examples/04-LoginLogout/LoginLogout';
 import ShowHidePassword from '../lessons/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
+import IfElse from '../lessons/04-conditional-rendering/examples/01-if-else/IfElse';
+import Home from '../pages/Home';
+import '../pages/Lesson.css';
+import NotFound from '../pages/NotFound';
 export default function AppRoutes() {
   return (
     <Routes>
@@ -123,6 +123,7 @@ export default function AppRoutes() {
           </section>
         }
       />
+      <Route path='/conditional-rendering/if-else' element={<IfElse />} />
       <Route
         path='/props/props-with-destructuring'
         element={<DestructureEmployeeList />}

@@ -36,6 +36,20 @@ export const lessonCategories: LessonCategory[] = [
       },
     ],
   },
+
+  {
+    id: 'conditional rendering',
+    label: 'Conditional Rendering',
+    lessons: [
+      {
+        to: '/conditional-rendering/if-else',
+        number: '01',
+        title: 'if-else',
+        description: 'if-else conditional rendering',
+      },
+    ],
+  },
+
   {
     id: 'state',
     label: 'State & Hooks',
