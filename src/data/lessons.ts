@@ -47,6 +47,12 @@ export const lessonCategories: LessonCategory[] = [
         title: 'if-else',
         description: 'if-else conditional rendering',
       },
+      {
+        to: '/conditional-rendering/ternary-operator',
+        number: '02',
+        title: 'ternary-operator',
+        description: 'ternary operator conditional rendering',
+      },
     ],
   },
 

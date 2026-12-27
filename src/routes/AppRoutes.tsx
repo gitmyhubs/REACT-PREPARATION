@@ -11,6 +11,7 @@ import SkillsUseState from '../lessons/03-use-state/examples/03-addSkills/Skills
 import LoginLogout from '../lessons/03-use-state/examples/04-LoginLogout/LoginLogout';
 import ShowHidePassword from '../lessons/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
 import IfElse from '../lessons/04-conditional-rendering/examples/01-if-else/IfElse';
+import TernaryOperatorList from '../lessons/04-conditional-rendering/examples/02-ternary-operator/TernaryOperatorList';
 import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
@@ -124,6 +125,10 @@ export default function AppRoutes() {
         }
       />
       <Route path='/conditional-rendering/if-else' element={<IfElse />} />
+      <Route
+        path='/conditional-rendering/ternary-operator'
+        element={<TernaryOperatorList />}
+      />
       <Route
         path='/props/props-with-destructuring'
         element={<DestructureEmployeeList />}
