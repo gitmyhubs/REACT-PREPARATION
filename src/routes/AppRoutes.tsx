@@ -12,6 +12,7 @@ import LoginLogout from '../lessons/03-use-state/examples/04-LoginLogout/LoginLo
 import ShowHidePassword from '../lessons/03-use-state/examples/05-ShowHidePassword/ShowHidePassword';
 import IfElse from '../lessons/04-conditional-rendering/examples/01-if-else/IfElse';
 import TernaryOperatorList from '../lessons/04-conditional-rendering/examples/02-ternary-operator/TernaryOperatorList';
+import AdminDashboard from '../lessons/04-conditional-rendering/examples/03-logical-and/AdminDashboard';
 import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
@@ -128,6 +129,10 @@ export default function AppRoutes() {
       <Route
         path='/conditional-rendering/ternary-operator'
         element={<TernaryOperatorList />}
+      />
+      <Route
+        path='/conditional-rendering/logical-AND-operator'
+        element={<AdminDashboard isAdmin={true} />}
       />
       <Route
         path='/props/props-with-destructuring'
