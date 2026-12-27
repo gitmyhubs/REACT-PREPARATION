@@ -53,6 +53,12 @@ export const lessonCategories: LessonCategory[] = [
         title: 'ternary-operator',
         description: 'ternary operator conditional rendering',
       },
+      {
+        to: '/conditional-rendering/logical-AND-operator',
+        number: '03',
+        title: 'Logical AND Operator',
+        description: 'Logical AND Operator conditional rendering',
+      },
     ],
   },
 
