@@ -1,10 +1,9 @@
-import { Box, Typography } from '@mui/material';
+import AdminLayout from './components/layout/AdminLayout';
 
 export default function AdminDashboardApp() {
   return (
-    <Box>
-      <Typography>Admin Dashboard</Typography>
-      <Typography>Welcome to Admin Dashboard!</Typography>
-    </Box>
+    <>
+      <AdminLayout />
+    </>
   );
 }
