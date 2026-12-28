@@ -16,6 +16,7 @@ import AdminDashboard from '../lessons/04-conditional-rendering/examples/03-logi
 import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
+import AdminDashboardApp from '../projects/admin-dashboard/AdminDashboardApp';
 export default function AppRoutes() {
   return (
     <Routes>
@@ -150,6 +151,11 @@ export default function AppRoutes() {
       <Route
         path='/state/useState/ShowHidePassword'
         element={<ShowHidePassword />}
+      />
+      {/* Admin Dashboard App */}
+      <Route
+        path='projects/admin-dashboard/AdminDashboardApp'
+        element={<AdminDashboardApp />}
       />
       <Route path='*' element={<NotFound />} />
     </Routes>

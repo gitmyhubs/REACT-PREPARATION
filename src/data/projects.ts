@@ -20,7 +20,14 @@ export const projectCategories = [
   {
     id: 'intermediate',
     label: 'Intermediate Projects',
-    projects: [],
+    projects: [
+      {
+        to: '/projects/admin-dashboard/AdminDashboardApp',
+        number: '01',
+        title: 'Admin Dashboard App',
+        description: 'Admin Dashboard App',
+      },
+    ],
   },
   {
     id: 'advanced',
