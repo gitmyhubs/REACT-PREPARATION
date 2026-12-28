@@ -1,5 +1,5 @@
 import { Route, Routes } from 'react-router';
-
+import SiteLayout from '../components/layout/SiteLayout';
 import DestructureEmployeeList from '../lessons/01-basic-props/components/destructuring/DestructureEmployeeList';
 import Employee from '../lessons/01-basic-props/components/Employee';
 import Product from '../lessons/01-basic-props/components/Product';
@@ -20,144 +20,147 @@ import AdminDashboardApp from '../projects/admin-dashboard/AdminDashboardApp';
 export default function AppRoutes() {
   return (
     <Routes>
-      <Route path='/' element={<Home />} />
+      <Route element={<SiteLayout />}>
+        <Route path='/' element={<Home />} />
 
-      <Route
-        path='/props/basic-props'
-        element={
-          <section className='lesson-page'>
-            <header className='lesson-header'>
-              <p className='eyebrow'>Lesson 01</p>
-              <h1>Basic Props</h1>
-              <p className='lesson-lead'>
-                Props let you pass data from a parent component into a child
-                component. Try changing a value below and watch the same
-                component render different content.
-              </p>
-            </header>
+        <Route
+          path='/props/basic-props'
+          element={
+            <section className='lesson-page'>
+              <header className='lesson-header'>
+                <p className='eyebrow'>Lesson 01</p>
+                <h1>Basic Props</h1>
+                <p className='lesson-lead'>
+                  Props let you pass data from a parent component into a child
+                  component. Try changing a value below and watch the same
+                  component render different content.
+                </p>
+              </header>
 
-            <div className='demo-grid'>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Product</span>
-                <Product
-                  name='Laptop'
-                  price={50000}
-                  category='Electronics'
-                  availability='Available'
-                />
-              </article>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Product</span>
-                <Product
-                  name='Mobile'
-                  price={20000}
-                  category='Electronics'
-                  availability='Not Available'
-                />
-              </article>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Product</span>
-                <Product
-                  name='Chair'
-                  price={2000}
-                  category='Furniture'
-                  availability='Available'
-                />
-              </article>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Employee</span>
-                <Employee
-                  name='Piyush'
-                  age={30}
-                  position='Software Engineer'
-                  department='IT'
-                  salary={75000}
-                />
-              </article>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Employee</span>
-                <Employee
-                  name='Salman Khan'
-                  age={55}
-                  position='Actor'
-                  department='Entertainment'
-                  salary={100000}
-                />
-              </article>
-            </div>
-          </section>
-        }
-      />
+              <div className='demo-grid'>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Product</span>
+                  <Product
+                    name='Laptop'
+                    price={50000}
+                    category='Electronics'
+                    availability='Available'
+                  />
+                </article>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Product</span>
+                  <Product
+                    name='Mobile'
+                    price={20000}
+                    category='Electronics'
+                    availability='Not Available'
+                  />
+                </article>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Product</span>
+                  <Product
+                    name='Chair'
+                    price={2000}
+                    category='Furniture'
+                    availability='Available'
+                  />
+                </article>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Employee</span>
+                  <Employee
+                    name='Piyush'
+                    age={30}
+                    position='Software Engineer'
+                    department='IT'
+                    salary={75000}
+                  />
+                </article>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Employee</span>
+                  <Employee
+                    name='Salman Khan'
+                    age={55}
+                    position='Actor'
+                    department='Entertainment'
+                    salary={100000}
+                  />
+                </article>
+              </div>
+            </section>
+          }
+        />
 
-      <Route
-        path='/props/typescript-props'
-        element={
-          <section className='lesson-page'>
-            <header className='lesson-header'>
-              <p className='eyebrow'>Lesson 02</p>
-              <h1>TypeScript Props</h1>
-              <p className='lesson-lead'>
-                Describe the shape of your props with a TypeScript interface.
-                Optional fields, such as availability, are marked with a
-                question mark.
-              </p>
-            </header>
+        <Route
+          path='/props/typescript-props'
+          element={
+            <section className='lesson-page'>
+              <header className='lesson-header'>
+                <p className='eyebrow'>Lesson 02</p>
+                <h1>TypeScript Props</h1>
+                <p className='lesson-lead'>
+                  Describe the shape of your props with a TypeScript interface.
+                  Optional fields, such as availability, are marked with a
+                  question mark.
+                </p>
+              </header>
 
-            <div className='demo-grid'>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Product</span>
-                <TypeScriptPropsProduct
-                  name='Laptop'
-                  price={50000}
-                  category='Electronics'
-                  availability={true}
-                />
-              </article>
-              <article className='demo-card'>
-                <span className='demo-card-label'>Product</span>
-                <TypeScriptPropsProduct
-                  name='Mobile'
-                  price={20000}
-                  category='Electronics'
-                  availability={false}
-                />
-              </article>
-            </div>
-          </section>
-        }
-      />
-      <Route path='/conditional-rendering/if-else' element={<IfElse />} />
-      <Route
-        path='/conditional-rendering/ternary-operator'
-        element={<TernaryOperatorList />}
-      />
-      <Route
-        path='/conditional-rendering/logical-AND-operator'
-        element={<AdminDashboard isAdmin={true} />}
-      />
-      <Route
-        path='/props/props-with-destructuring'
-        element={<DestructureEmployeeList />}
-      />
+              <div className='demo-grid'>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Product</span>
+                  <TypeScriptPropsProduct
+                    name='Laptop'
+                    price={50000}
+                    category='Electronics'
+                    availability={true}
+                  />
+                </article>
+                <article className='demo-card'>
+                  <span className='demo-card-label'>Product</span>
+                  <TypeScriptPropsProduct
+                    name='Mobile'
+                    price={20000}
+                    category='Electronics'
+                    availability={false}
+                  />
+                </article>
+              </div>
+            </section>
+          }
+        />
+        <Route path='/conditional-rendering/if-else' element={<IfElse />} />
+        <Route
+          path='/conditional-rendering/ternary-operator'
+          element={<TernaryOperatorList />}
+        />
+        <Route
+          path='/conditional-rendering/logical-AND-operator'
+          element={<AdminDashboard isAdmin={true} />}
+        />
+        <Route
+          path='/props/props-with-destructuring'
+          element={<DestructureEmployeeList />}
+        />
 
-      <Route path='/state/useState/counter' element={<Counter />} />
-      <Route path='/state/useState/counter-app' element={<CounterApp />} />
-      <Route
-        path='/state/useState/change-name'
-        element={<UseStateChangeName />}
-      />
-      <Route path='/state/useState/skills' element={<SkillsUseState />} />
-      <Route path='/state/useState/login' element={<LoginLogout />} />
-      <Route
-        path='/state/useState/ShowHidePassword'
-        element={<ShowHidePassword />}
-      />
+        <Route path='/state/useState/counter' element={<Counter />} />
+        <Route path='/state/useState/counter-app' element={<CounterApp />} />
+        <Route
+          path='/state/useState/change-name'
+          element={<UseStateChangeName />}
+        />
+        <Route path='/state/useState/skills' element={<SkillsUseState />} />
+        <Route path='/state/useState/login' element={<LoginLogout />} />
+        <Route
+          path='/state/useState/ShowHidePassword'
+          element={<ShowHidePassword />}
+        />
+        <Route path='*' element={<NotFound />} />
+      </Route>
+
       {/* Admin Dashboard App */}
       <Route
         path='projects/admin-dashboard/AdminDashboardApp'
         element={<AdminDashboardApp />}
       />
-      <Route path='*' element={<NotFound />} />
     </Routes>
   );
 }
