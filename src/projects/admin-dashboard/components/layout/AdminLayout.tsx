@@ -1,7 +1,8 @@
 import { useState } from 'react';
 
-import { Box, Typography } from '@mui/material';
+import { Box, CssBaseline, ThemeProvider, Typography } from '@mui/material';
 
+import adminTheme from '../../theme/adminTheme';
 import Header from '../layout/Header';
 import Sidebar from '../layout/Sidebar';
 
@@ -32,43 +33,46 @@ export default function AdminLayout() {
   const pageTitle = pageTitles[selectedPage] ?? 'Dashboard';
 
   return (
-    <Box sx={{ display: 'flex', minHeight: '100vh' }}>
-      {/* Sidebar */}
-      <Sidebar
-        mobileOpen={mobileOpen}
-        selectedPage={selectedPage}
-        onClose={handleDrawerClose}
-        onNavigate={handleNavigation}
-      />
+    <ThemeProvider theme={adminTheme}>
+      <CssBaseline />
+      <Box sx={{ display: 'flex', minHeight: '100vh' }}>
+        {/* Sidebar */}
+        <Sidebar
+          mobileOpen={mobileOpen}
+          selectedPage={selectedPage}
+          onClose={handleDrawerClose}
+          onNavigate={handleNavigation}
+        />
 
-      {/* Main Content */}
-      <Box
-        component='main'
-        sx={{
-          flexGrow: 1,
-          minWidth: 0,
-        }}
-      >
-        {/* Header */}
-        <Header title={pageTitle} onMenuClick={handleMenuClick} />
+        {/* Main Content */}
+        <Box
+          component='main'
+          sx={{
+            flexGrow: 1,
+            minWidth: 0,
+          }}
+        >
+          {/* Header */}
+          <Header title={pageTitle} onMenuClick={handleMenuClick} />
 
-        {/* Page Content */}
-        <Box sx={{ p: { xs: 2, sm: 3 } }}>
-          <Typography
-            variant='h5'
-            sx={{
-              fontWeight: 'bold',
-              mb: 1,
-            }}
-          >
-            {pageTitle}
-          </Typography>
+          {/* Page Content */}
+          <Box sx={{ p: { xs: 2, sm: 3 } }}>
+            <Typography
+              variant='h5'
+              sx={{
+                fontWeight: 'bold',
+                mb: 1,
+              }}
+            >
+              {pageTitle}
+            </Typography>
 
-          <Typography color='text.secondary'>
-            Welcome to the {pageTitle} page.
-          </Typography>
+            <Typography color='text.secondary'>
+              Welcome to the {pageTitle} page.
+            </Typography>
+          </Box>
         </Box>
       </Box>
-    </Box>
+    </ThemeProvider>
   );
 }
