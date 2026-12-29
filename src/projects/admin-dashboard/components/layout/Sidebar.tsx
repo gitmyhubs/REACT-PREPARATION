@@ -85,10 +85,10 @@ export default function Sidebar({
                 backgroundColor: '#f5f5f5',
               },
               '&.Mui-selected, &.Mui-selected:hover': {
-                backgroundColor: '#e3f2fd',
+                backgroundColor: '#EEF2FF',
                 color: 'primary.dark',
                 '& .MuiListItemIcon-root': {
-                  color: 'primary.dark',
+                  color: 'primary.main',
                 },
               },
             }}

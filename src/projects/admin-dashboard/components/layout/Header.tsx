@@ -63,7 +63,7 @@ export default function Header({ title, onMenuClick }: HeaderProps) {
               mx: { xs: 0, sm: undefined },
               mr: { sm: 1 },
             },
-            '&:hover': { backgroundColor: 'var(--color-primary-soft)' },
+            '&:hover': { backgroundColor: 'primary.light' },
           }}
         >
           <Box component='span' sx={{ display: { xs: 'none', sm: 'inline' } }}>
@@ -71,7 +71,10 @@ export default function Header({ title, onMenuClick }: HeaderProps) {
           </Box>
         </Button>
         {/* Notifications */}
-        <IconButton color='inherit'>
+        <IconButton
+          color='primary'
+          sx={{ '&:hover': { bgcolor: 'primary.light' } }}
+        >
           <NotificationsIcon />
         </IconButton>
 
