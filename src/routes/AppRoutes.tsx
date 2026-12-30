@@ -17,6 +17,7 @@ import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
 import AdminDashboardApp from '../projects/admin-dashboard/AdminDashboardApp';
+import UserManagement from '../projects/admin-dashboard/components/users/UserManagement';
 export default function AppRoutes() {
   return (
     <Routes>
@@ -160,6 +161,10 @@ export default function AppRoutes() {
       <Route
         path='projects/admin-dashboard/AdminDashboardApp'
         element={<AdminDashboardApp />}
+      />
+      <Route
+        path='projects/admin-dashboard/users'
+        element={<UserManagement />}
       />
     </Routes>
   );
