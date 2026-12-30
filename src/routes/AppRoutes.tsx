@@ -1,4 +1,4 @@
-import { Route, Routes } from 'react-router';
+import { Navigate, Route, Routes } from 'react-router';
 import SiteLayout from '../components/layout/SiteLayout';
 import DestructureEmployeeList from '../lessons/01-basic-props/components/destructuring/DestructureEmployeeList';
 import Employee from '../lessons/01-basic-props/components/Employee';
@@ -17,6 +17,7 @@ import Home from '../pages/Home';
 import '../pages/Lesson.css';
 import NotFound from '../pages/NotFound';
 import AdminDashboardApp from '../projects/admin-dashboard/AdminDashboardApp';
+import PlaceholderPage from '../projects/admin-dashboard/components/layout/PlaceholderPage';
 import UserManagement from '../projects/admin-dashboard/components/users/UserManagement';
 export default function AppRoutes() {
   return (
@@ -158,14 +159,20 @@ export default function AppRoutes() {
       </Route>
 
       {/* Admin Dashboard App */}
-      <Route
-        path='projects/admin-dashboard/AdminDashboardApp'
-        element={<AdminDashboardApp />}
-      />
-      <Route
-        path='projects/admin-dashboard/users'
-        element={<UserManagement />}
-      />
+      <Route path='projects/admin-dashboard' element={<AdminDashboardApp />}>
+        <Route index element={<PlaceholderPage title='Dashboard Overview' />} />
+        <Route path='users' element={<UserManagement />} />
+        <Route
+          path='analytics'
+          element={<PlaceholderPage title='Analytics' />}
+        />
+        <Route path='settings' element={<PlaceholderPage title='Settings' />} />
+        {/* keeps your old link working */}
+        <Route
+          path='AdminDashboardApp'
+          element={<Navigate to='..' replace />}
+        />
+      </Route>
     </Routes>
   );
 }
