@@ -2,6 +2,7 @@ import Box from '@mui/material/Box';
 import type { GridColDef } from '@mui/x-data-grid';
 import { DataGrid } from '@mui/x-data-grid';
 
+import { useEffect, useState } from 'react';
 import type { User } from '../../data/users';
 import { users } from '../../data/users';
 const columns: GridColDef<User>[] = [
@@ -26,6 +27,11 @@ const columns: GridColDef<User>[] = [
 ];
 
 export default function UserManagement() {
+  const [loading, setLoading] = useState(true);
+  useEffect(() => {
+    const timer = setTimeout(() => setLoading(false), 1500);
+    return () => clearTimeout(timer);
+  });
   return (
     <>
       <Box sx={{ height: 400, width: '100%' }}>
@@ -34,12 +40,19 @@ export default function UserManagement() {
           columns={columns}
           initialState={{
             pagination: {
-              paginationModel: { pageSize: 5 },
+              paginationModel: { pageSize: 10 },
             },
           }}
-          pageSizeOptions={[5]}
+          pageSizeOptions={[10]}
           checkboxSelection
           disableRowSelectionOnClick
+          loading={loading}
+          slotProps={{
+            loadingOverlay: {
+              variant: 'skeleton',
+              noRowsVariant: 'skeleton',
+            },
+          }}
         />
       </Box>
     </>
