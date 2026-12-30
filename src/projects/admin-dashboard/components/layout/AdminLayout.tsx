@@ -5,7 +5,7 @@ import { Box, CssBaseline, ThemeProvider, Typography } from '@mui/material';
 import adminTheme from '../../theme/adminTheme';
 import Header from '../layout/Header';
 import Sidebar from '../layout/Sidebar';
-
+import UserManagement from '../users/UserManagement';
 const pageTitles: Record<string, string> = {
   dashboard: 'Dashboard Overview',
   users: 'User Management',
@@ -56,20 +56,27 @@ export default function AdminLayout() {
           <Header title={pageTitle} onMenuClick={handleMenuClick} />
 
           {/* Page Content */}
+          {/* Page Content */}
           <Box sx={{ p: { xs: 2, sm: 3 } }}>
-            <Typography
-              variant='h5'
-              sx={{
-                fontWeight: 'bold',
-                mb: 1,
-              }}
-            >
-              {pageTitle}
-            </Typography>
+            {selectedPage === 'users' ? (
+              <UserManagement />
+            ) : (
+              <>
+                <Typography
+                  variant='h5'
+                  sx={{
+                    fontWeight: 'bold',
+                    mb: 1,
+                  }}
+                >
+                  {pageTitle}
+                </Typography>
 
-            <Typography color='text.secondary'>
-              Welcome to the {pageTitle} page.
-            </Typography>
+                <Typography color='text.secondary'>
+                  Welcome to the {pageTitle} page.
+                </Typography>
+              </>
+            )}
           </Box>
         </Box>
       </Box>
