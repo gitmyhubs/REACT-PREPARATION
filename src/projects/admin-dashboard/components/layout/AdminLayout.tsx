@@ -1,11 +1,10 @@
 import { useState } from 'react';
 
-import { Box, CssBaseline, ThemeProvider, Typography } from '@mui/material';
-
+import { Box, CssBaseline, ThemeProvider } from '@mui/material';
+import { Outlet, useLocation, useNavigate } from 'react-router';
 import adminTheme from '../../theme/adminTheme';
 import Header from '../layout/Header';
 import Sidebar from '../layout/Sidebar';
-import UserManagement from '../users/UserManagement';
 const pageTitles: Record<string, string> = {
   dashboard: 'Dashboard Overview',
   users: 'User Management',
@@ -16,14 +15,17 @@ const pageTitles: Record<string, string> = {
 export default function AdminLayout() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const [selectedPage, setSelectedPage] = useState('dashboard');
+  const { pathname } = useLocation();
+  const navigate = useNavigate();
+  const selectedPage = pathname.split('/')[3] || 'dashboard';
 
   const handleDrawerClose = () => {
     setMobileOpen(false);
   };
 
   const handleNavigation = (page: string) => {
-    setSelectedPage(page);
+    const base = '/projects/admin-dashboard';
+    navigate(page === 'dashboard' ? base : `${base}/${page}`);
   };
 
   const handleMenuClick = () => {
@@ -56,27 +58,8 @@ export default function AdminLayout() {
           <Header title={pageTitle} onMenuClick={handleMenuClick} />
 
           {/* Page Content */}
-          {/* Page Content */}
           <Box sx={{ p: { xs: 2, sm: 3 } }}>
-            {selectedPage === 'users' ? (
-              <UserManagement />
-            ) : (
-              <>
-                <Typography
-                  variant='h5'
-                  sx={{
-                    fontWeight: 'bold',
-                    mb: 1,
-                  }}
-                >
-                  {pageTitle}
-                </Typography>
-
-                <Typography color='text.secondary'>
-                  Welcome to the {pageTitle} page.
-                </Typography>
-              </>
-            )}
+            <Outlet />
           </Box>
         </Box>
       </Box>
